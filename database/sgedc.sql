@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS sgedc CHARACTER SET utf8mb4;
+USE sgedc;
+
+CREATE TABLE IF NOT EXISTS jugadores (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    documento VARCHAR(20) NOT NULL UNIQUE,
+    nombres VARCHAR(60) NOT NULL,
+    apellidos VARCHAR(60) NOT NULL,
+    fecha_nacimiento DATE NOT NULL,
+    categoria VARCHAR(20) NOT NULL
+);
